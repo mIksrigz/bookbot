@@ -4,7 +4,7 @@ BookBot is my first [Boot.dev](https://www.boot.dev) project!
 
 Bookbot writes you report with stats about book
 
-! [](./sample.png)
+![example](./sample.png)
 
 ## Where to find books
 
@@ -16,7 +16,7 @@ Bookbot writes you report with stats about book
 
 ```bash
 
-python3 main.py <path to book>
+python3 main.py (path to book)
 
 ```
 
