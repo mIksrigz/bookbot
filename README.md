@@ -10,7 +10,7 @@ Bookbot writes you report with stats about book
 
 - You can download books from [Gutenberg Project](https://www.gutenberg.org/) website.
 
-- there is a link to [Pride and Prejudice](https://www.gutenberg.org/)
+- there is a link to [Pride and Prejudice](https://www.gutenberg.org/cache/epub/1342/pg1342.txt)
 
 ## Usage
 
